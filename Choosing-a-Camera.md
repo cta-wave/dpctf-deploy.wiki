@@ -4,7 +4,8 @@
 3. Do you need to test audio / video sync?
 4. Do you need to test playback of movie-length content?
 5. Do you want automatic control of recording (or is manual control enough)?
-6. How much can you afford?
+6. Do you want to stream to a PC or is recording locally and moving it across good enough
+7. How much can you afford?
 
 # Decide what (if anything) meets your requirements
 
@@ -16,6 +17,7 @@ The following table shows how well examples of various recording devices meet th
 |Record audio, video and audio|||||
 |Test audio/video sync|||||
 |Test playback of movie-length content|||||
+|Streaming or local recording||Streaming only with severe limitations|||
 |Automatic control of recording|No|No|No|No|Yes|
 |Example device (1)|Generic cellphone|Samsung S23+|Logitech BRIO 4K Webcam|Go Pro Hero 11|Blackmagic Cinema 6K|
 |Approximate Price|$500|$800-$1000|about $200|about $300|$6000|
