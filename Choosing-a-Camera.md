@@ -17,7 +17,7 @@ The following table shows how well examples of various recording devices meet th
 |Record audio, video and audio|||||
 |Test audio/video sync|||||
 |Test playback of movie-length content|||||
-|Streaming or local recording||Streaming only with severe limitations|||
+|Streaming or local recording|Effectively no due to severe limitations|Effectively no due to severe limitations|||
 |Automatic control of recording|No|No|No|No|Yes|
 |Example device (1)|Generic cellphone|Samsung S23+|Logitech BRIO 4K Webcam|Go Pro Hero 11|Blackmagic Cinema 6K|
 |Approximate Price|$500|$800-$1000|about $200|about $300|$6000|
