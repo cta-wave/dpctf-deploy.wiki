@@ -20,7 +20,7 @@ The following table shows how well examples of various recording devices meet th
 |Test playback of movie-length content (up to 60fps recording)|Yes, using a mains power supply|Yes, using a mains power supply|Yes|Yes, using a mains power supply with battery removed|Yes|
 |~120fps recording for a long duration or a long term use|Not recommended due to overheating or potential battery failures (due to frequent charging/draining)|Not recommended due to overheating or potential battery failures (due to frequent charging/draining)|Yes|Not recommended due to overheating or potential battery failures (due to frequent charging/draining); 120fps recording also requires battery|Yes|
 |a. Streaming or local recording<br/> b. Recording on the camera (e.g.: SD card) and can be downloaded automatically to local|No, due to severe limitations|No, due to severe limitations|Yes|Yes, video only|Yes|
-|Manually copy recordings from camera (e.g.: SD card) to local|Yes|Yes|Not available|Yes|Yes|
+|Manually copy recordings from camera (e.g.: SD card) to local|Yes|Yes|No|Yes|Yes|
 |Example device (1)|Generic cellphone|Samsung S23+|Logitech BRIO 4K Webcam|Go Pro Hero 11|Blackmagic Cinema 6K|
 |Approximate Price|$500|$1000|$200|$300|$3000|
 
