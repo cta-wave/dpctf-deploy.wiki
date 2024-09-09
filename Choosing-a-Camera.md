@@ -12,7 +12,7 @@
 
 The following table shows how well examples of various recording devices meet these requirements.
 
-|Requirement|Average cell phone|High-end cell phone|Webcam|Mobile camera|Low-end professional camera|
+|Requirement|Mid-range cell phone|High-end cell phone|Webcam|Mobile camera|Low-end professional camera|
 |-----------|-----------------|------------------|------|-------------|---------------------------|
 |Test 1080p50/60, 2180p50/60|No|Yes|No|Yes|Yes|
 |Record audio, video and audio|Yes|Yes|No|Yes|Yes|
@@ -21,7 +21,7 @@ The following table shows how well examples of various recording devices meet th
 |~120fps recording for a long duration or a long term use|Not recommended due to overheating or potential battery failures (due to frequent charging/draining)|Not recommended due to overheating or potential battery failures (due to frequent charging/draining)|Yes|Not recommended due to overheating or potential battery failures (due to frequent charging/draining); 120fps recording also requires battery|Yes|
 |a. Streaming or local recording<br/> b. Recording on the camera (e.g.: SD card) and can be downloaded automatically to local|No, due to severe limitations|No, due to severe limitations|Yes|Yes, video only|Yes|
 |Manually copy recordings from camera (e.g.: SD card) to local|Yes|Yes|No|Yes|Yes|
-|Example device (1)|Generic cellphone|Samsung S23+|Logitech BRIO 4K Webcam|Go Pro Hero 11|Blackmagic Cinema 6K|
+|Example device (1)|Generic cell phone|Samsung S23+|Logitech BRIO 4K Webcam|Go Pro Hero 11|Blackmagic Cinema 6K|
 |Approximate Price|$500|$1000|$200|$300|$3000|
 
 (1) Example devices are ones used to some extent during the development of the WAVE media test suite for devices. It is expected that similar products will have similar capabilities. 
